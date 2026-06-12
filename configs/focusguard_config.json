@@ -1,0 +1,10 @@
+{
+  "allowed_apps": [
+    "chrome.exe"
+  ],
+  "allowed_chrome_tabs": [
+    "IEProject2",
+    "Meet - bqy-jkkd-bzp"
+  ],
+  "grace_period": 3.0
+}
